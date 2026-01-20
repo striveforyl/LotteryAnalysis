@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "D:\\SoftWare\\anaconda3\\python.exe",
+  "python.envFile": "${workspaceFolder}\\.env"
+}
